@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Josi Berlatto</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #4b1028;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        header {
+            height: 55px;
+            background: #7b2545;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 25px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 10;
+        }
+
+        header h3 {
+            font-size: 14px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 90px 25px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .home img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #e6a0a8;
+        }
+
+        .home h1 {
+            margin-top: 20px;
+            color: #f4b3bc;
+            font-size: 35px;
+        }
+
+        .home p {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+
+        .box {
+            max-width: 400px;
+            text-align: center;
+        }
+
+
+        h2 {
+            color: #f7a6b0;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .lista {
+            width: 100%;
+            max-width: 350px;
+        }
+
+        .item {
+            background: #741f42;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 20px;
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            width: 100%;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .card {
+            background: #fff;
+            color: #333;
+            padding: 15px;
+            margin: 12px;
+            border-radius: 15px;
+            max-width: 350px;
+        }
+
+        .btn {
+            width: 280px;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 30px;
+            background: #8e3154;
+            text-align: center;
+            color: white;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #300817;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h3>Josi Berlatto</h3>
+    </header>
+
+    <section class="home">
+
+        <img src="img/Josi.png">
+        <h1>Josi Berlatto</h1>
+        <p>
+            Especialista em realçar sua beleza
+            com cuidado e profissionalismo.
+        </p>
+
+    </section>
+
+    <section>
+        <div class="box">
+
+            <h2>Quem Sou Eu</h2>
+            <p>
+                Mais de 20 anos transformando beleza
+                em autoestima. Trabalho com técnicas
+                personalizadas para cada cliente.
+            </p>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Serviços</h2>
+        <div class="lista">
+            <div class="item">
+                💄 Maquiagem
+            </div>
+
+            <div class="item">
+                💇 Cabelos
+            </div>
+            <div class="item">
+                🌸 Procedimentos
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Portfólio</h2>
+        <div class="galeria">
+
+            <img src="img/maquiagem1.jpg">
+            <img src="img/maquiagem2.jpg">
+            <img src="img/maquiagem3.webp">
+            <img src="img/maquiagem4.jpg">
+
+        </div>
+    </section>
+
+    <section>
+
+        <h2>Depoimentos</h2>
+
+        <div class="card">
+            "Atendimento maravilhoso, fiquei muito feliz com o resultado!"
+        </div>
+
+        <div class="card">
+            "Profissional incrível e muito cuidadosa."
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Links Úteis</h2>
+
+        <a class="btn" href="https://wa.me/5554984092692" target="_blank">
+            WhatsApp
+            
+        </a>
+
+        <a class="btn" href="https://instagram.com/byjosiberlatto" target="_blank">
+            Instagram
+        </a>
+
+        <a class="btn" href="https://maps.app.goo.gl/apJEArmtQcBAbHzV9?g_st=iw" target="_blank">
+            Localização
+        </a>
+
+    </section>
+
+    <footer>
+
+        © Josi Berlatto
+
+    </footer>
+
+</body>
+
+</html>
